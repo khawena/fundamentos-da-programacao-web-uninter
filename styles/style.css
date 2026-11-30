@@ -1,0 +1,99 @@
+*{ /* Usei o seletor universal para já deixar o CSS formatado sem margens e no formato de caixa. */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body { /* no body já defini a cor de fundo, a cor da fonte e a fonte que estará ao longo do html.*/
+    background-color: #EDE9E6;
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #5C4F4A;
+}
+
+.menu_nav { /* o menu navegável tem espaçamento interno e externo, está centralizado e o display flex alinha os itens do menu. */
+    padding: 2%;
+    justify-content: center;
+    display: flex;
+    gap: 15px;
+}
+
+.menu_link { /* coloquei uma borda com a cor escolhida, os lados arredondados, espaçamento, sem a decoração que já vem no CSS. Escolhi também cor, tamanho da fonte e peso. */
+    border: 1px solid #C9996B;
+    border-radius: 8px;
+    padding: 1% 2%;
+    text-decoration: none;
+    color: #5C4F4A;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.menu_link:hover { /* o hover é importante para mostrar uma mudança quando o mouse está em cima do link. Aqui acontece uma mudança de cores. */
+    background-color: #C9996B;
+    color: #FFFFFF;
+}
+
+.conteudo { /* Optei por delimitar o tamanho das sections, para a estética da página ficar melhor, coloquei uma margem e centralizei o conteúdo. */
+    max-width: 650px;
+    margin: 35px auto;
+    text-align: center;
+}
+
+.titulo { /* tamanho da fonte do título, peso e uma margem para separação do conteúdo. */
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+p { /* a única mudança necessária na tag <p> foi o tamanho da fonte. */
+    font-size: 16px;
+}
+
+h2 { /* nesta tag eu alterei apenas o tamanho da fonte e uma margem. */
+    font-size: 18px;
+    margin: 10px;
+}
+
+a { /* tirei a decoração do link. */
+    text-decoration: none;
+}
+
+.imagem_contato { /* delimitei o tamanho das imagens utilizadas nos links. */
+    width: 75px;
+    height: 75px;
+}
+
+#formulario { /* o formulário consta de display flexível para alinhá-lo, no formato de coluna, espaçamentos e tamanho já delimitado. */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: 35px auto;
+}
+
+input, textarea, button { /* já apliquei esse estilo nessas 3 tags, consta de espaçamento, borda, cor e repeti a fonte aqui porque aconteceu alguma interferência.*/
+    padding: 8px;
+    border: 1px solid #C9996B;
+    border-radius: 8px;
+    color: #5C4F4A;
+    font-family: 'Trebuchet MS', sans-serif;    
+}
+
+button { /* no botão apliquei outra cor. Mesmo ele estando em cima, para pegar outros estilos, reforcei aqui apenas a mudança da cor.*/
+    color: #5C4F4A;
+}
+
+button:hover { /* apliquei um hover para destacar o button quando o mouse estiver em cima dele. */
+    background-color: #C9996B;
+    color: #FFFFFF;
+}
+
+.rodape { /* deixei o rodapé fixo, para ficar preso ao final da página, aplicado de ponta a ponta dela, com a fonte centralizada, escolha de cor de fonte e de background. */
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    padding: 2px;
+    background-color: #C9996B;
+    color:#FFFFFF;
+    text-align: center;
+    font-size: 12px;
+}
